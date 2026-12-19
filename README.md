@@ -59,6 +59,7 @@ work begins.
 | 09 | [docs/09-publication-checklist.md](docs/09-publication-checklist.md) | Release readiness and remaining GitHub account actions. |
 | 10 | [docs/10-external-claim-2026-11.md](docs/10-external-claim-2026-11.md) | Dated record of the November 2026 announcement of a Lean proof, its verification status, and what it means here. |
 | 11 | [docs/11-external-claims-2026-12.md](docs/11-external-claims-2026-12.md) | Dated record of the December 2026 announcement (abc, Vojta, effective Mordell and others; statements only) and of the state of the November proof |
+| 12 | [docs/12-external-claims-2026-12-19.md](docs/12-external-claims-2026-12-19.md) | Dated record: the December proofs released and machine-checked; whether the statements say what is intended is not settled |
 
 Reference material: [references/bibliography.md](references/bibliography.md).
 
