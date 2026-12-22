@@ -11,5 +11,6 @@ so. Nobody is contacted for these records.
 | 2026-11-21 | [docs/10](../docs/10-external-claim-2026-11.md) | Announced Lean proof of RH and of GRH for Dirichlet L-functions |
 | 2026-12-10 | [docs/11](../docs/11-external-claims-2026-12.md) | Announced abc, Vojta, effective Mordell and others (formal statements only); state of the November proof |
 | 2026-12-19 | [docs/12](../docs/12-external-claims-2026-12-19.md) | The December proofs released and machine-checked (Sutherland); fidelity of the statements not settled |
+| 2026-12-22 | [docs/13](../docs/13-external-claims-openai-math-2026-12-22.md) | A second set of claims (`openai/math`): Lean proofs stated for RH, the extended hypothesis for number fields, a 7/8 zero-free half-plane; not checked by us |
 
 New records are added as numbered files under `docs/` and listed here.
