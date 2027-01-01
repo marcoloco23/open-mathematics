@@ -1,5 +1,13 @@
 # Open Mathematics — Research Repository
 
+> **Programme paused (2027-01-01):** the Riemann hypothesis programme in this repository is
+> paused, because a machine-checked proof released by OpenAI on 2026-12-12 is now public and
+> A. Sutherland reports that it passes his independent checks; see
+> [`docs/14`](docs/14-external-claims-openai-math-2027-01-01.md). The repository stays as a
+> record: the dated records and the checked results already here remain as they are, and
+> nothing is withdrawn. We make no claim about the correctness of the external proof beyond
+> what docs/14 records.
+
 > **Current status (2026-11-21):** a machine-checked proof of RH, and of GRH for Dirichlet
 > L-functions, was announced outside this project on 2026-11-20 and is under community
 > verification; see the dated record in
@@ -61,6 +69,7 @@ work begins.
 | 11 | [docs/11-external-claims-2026-12.md](docs/11-external-claims-2026-12.md) | Dated record of the December 2026 announcement (abc, Vojta, effective Mordell and others; statements only) and of the state of the November proof |
 | 12 | [docs/12-external-claims-2026-12-19.md](docs/12-external-claims-2026-12-19.md) | Dated record: the December proofs released and machine-checked; whether the statements say what is intended is not settled |
 | 13 | [docs/13-external-claims-openai-math-2026-12-22.md](docs/13-external-claims-openai-math-2026-12-22.md) | Dated record: a second set of claims, the `openai/math` repository (Lean proofs stated for RH and its extension to number fields); not checked here |
+| 14 | [docs/14-external-claims-openai-math-2027-01-01.md](docs/14-external-claims-openai-math-2027-01-01.md) | Dated record: the `openai/math` statements read closely, an outside machine check of its RH proof, and the 31 December release; not checked here |
 
 Reference material: [references/bibliography.md](references/bibliography.md).
 

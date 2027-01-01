@@ -7,6 +7,8 @@
 
 ## Current status
 
+**Programme paused (2027-01-01):** see the note at the top of the [README](../README.md) and [docs/14](../docs/14-external-claims-openai-math-2027-01-01.md).
+
 **External event (recorded 2026-11-21):** on 2026-11-20 L. Alpöge announced a Lean 4
 proof, made with Claude, of RH and of GRH for Dirichlet L-functions. As of 2026-11-21
 the source compiles, uses only the three standard axioms, and is accepted by the Lean
