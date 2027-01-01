@@ -61,6 +61,7 @@ work begins.
 | 11 | [docs/11-external-claims-2026-12.md](docs/11-external-claims-2026-12.md) | Dated record of the December 2026 announcement (abc, Vojta, effective Mordell and others; statements only) and of the state of the November proof |
 | 12 | [docs/12-external-claims-2026-12-19.md](docs/12-external-claims-2026-12-19.md) | Dated record: the December proofs released and machine-checked; whether the statements say what is intended is not settled |
 | 13 | [docs/13-external-claims-openai-math-2026-12-22.md](docs/13-external-claims-openai-math-2026-12-22.md) | Dated record: a second set of claims, the `openai/math` repository (Lean proofs stated for RH and its extension to number fields); not checked here |
+| 14 | [docs/14-external-claims-openai-math-2027-01-01.md](docs/14-external-claims-openai-math-2027-01-01.md) | Dated record: the `openai/math` statements read closely, an outside machine check of its RH proof, and the 31 December release; not checked here |
 
 Reference material: [references/bibliography.md](references/bibliography.md).
 
