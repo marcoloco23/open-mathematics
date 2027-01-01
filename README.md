@@ -1,5 +1,13 @@
 # Open Mathematics — Research Repository
 
+> **Programme paused (2027-01-01):** the Riemann hypothesis programme in this repository is
+> paused, because a machine-checked proof released by OpenAI on 2026-12-12 is now public and
+> A. Sutherland reports that it passes his independent checks; see
+> [`docs/14`](docs/14-external-claims-openai-math-2027-01-01.md). The repository stays as a
+> record: the dated records and the checked results already here remain as they are, and
+> nothing is withdrawn. We make no claim about the correctness of the external proof beyond
+> what docs/14 records.
+
 > **Current status (2026-11-21):** a machine-checked proof of RH, and of GRH for Dirichlet
 > L-functions, was announced outside this project on 2026-11-20 and is under community
 > verification; see the dated record in
